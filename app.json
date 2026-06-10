@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Mission Control",
+    "slug": "mission-control-cross-platform",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "missioncontrol",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
